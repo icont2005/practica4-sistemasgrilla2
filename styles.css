@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    background-color: black;
+    color: rgb(91, 71, 61);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+    gap: 20px;
+
+    height: 100vh;
+}
+p{
+    background-color: rgb(220, 224, 245);
+    margin: 0px;
+}
+
+.img-face{
+    width: 12vh;
+}
+#unico1{
+    background-color: red;
+    color: rgb(28, 28, 26);
+    border-radius: 2px white;
+    grid-row: 2/4;
+    grid-column: 2;
+}
+
+#unico2{
+    grid-row: 4;
+    grid-column: 2/4;
+}
+
+#imag1{
+    width: 80%;
+    height: 80%;
+}
+
+
+
+
